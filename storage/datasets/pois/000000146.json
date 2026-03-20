@@ -1,0 +1,19 @@
+{
+  "study_name": "Planning Demo",
+  "anchor_id": "A1",
+  "anchor_name": "Study Center",
+  "anchor_type": "origin",
+  "anchor_lat": 34.2011,
+  "anchor_lon": -118.4148,
+  "radius_m": 2000,
+  "category_group": "health",
+  "category_group_name": "HEALTH",
+  "category_id": "health_dentist",
+  "category_name": "Dentist",
+  "poi_osm_type": null,
+  "poi_osm_id": null,
+  "poi_name": "1st Choice Dental",
+  "poi_lat": 34.1864224,
+  "poi_lon": -118.4150295,
+  "source": "osm"
+}

@@ -1,0 +1,69 @@
+{
+  "groups": [
+    { "id": "food_beverage", "label": "FOOD & BEVERAGE" },
+    { "id": "daily_retail", "label": "DAILY RETAIL" },
+    { "id": "health", "label": "HEALTH" },
+    { "id": "education", "label": "EDUCATION" },
+    { "id": "professional_office", "label": "PROFESSIONAL / OFFICE" },
+    { "id": "beauty", "label": "BEAUTY" }
+  ],
+  "categories": [
+    { "id": "food_restaurant", "label": "Restaurant", "group": "food_beverage", "tagsAny": [ { "k": "amenity", "v": "restaurant" } ] },
+    { "id": "food_fast_food", "label": "Fast Food", "group": "food_beverage", "tagsAny": [ { "k": "amenity", "v": "fast_food" } ] },
+    { "id": "food_cafe", "label": "Cafe", "group": "food_beverage", "tagsAny": [ { "k": "amenity", "v": "cafe" } ] },
+    { "id": "food_bar_pub", "label": "Bar / Pub", "group": "food_beverage", "tagsAny": [ { "k": "amenity", "v": "bar" }, { "k": "amenity", "v": "pub" } ] },
+
+    { "id": "retail_supermarket", "label": "Supermarket", "group": "daily_retail", "tagsAny": [ { "k": "shop", "v": "supermarket" } ] },
+    { "id": "retail_convenience", "label": "Convenience Store", "group": "daily_retail", "tagsAny": [ { "k": "shop", "v": "convenience" } ] },
+    { "id": "retail_grocery", "label": "Grocery", "group": "daily_retail", "tagsAny": [ { "k": "shop", "v": "grocery" } ] },
+    { "id": "retail_bakery", "label": "Bakery", "group": "daily_retail", "tagsAny": [ { "k": "shop", "v": "bakery" } ] },
+
+    { "id": "health_pharmacy", "label": "Pharmacy", "group": "health", "tagsAny": [ { "k": "amenity", "v": "pharmacy" }, { "k": "shop", "v": "pharmacy" } ] },
+    { "id": "health_clinic", "label": "Clinic", "group": "health", "tagsAny": [ { "k": "amenity", "v": "clinic" },{ "k": "healthcare", "v": "clinic" } ] },
+    { "id": "health_hospital", "label": "Hospital", "group": "health", "tagsAny": [ { "k": "amenity", "v": "hospital" } ] },
+    { "id": "health_dentist", "label": "Dentist", "group": "health", "tagsAny": [ { "k": "amenity", "v": "dentist" } ] },
+
+  {
+  "id": "edu_school",
+  "label": "School",
+  "group": "education",
+  "tagsAny": [
+    { "k": "amenity", "v": "school" }
+  ]
+},
+{
+  "id": "edu_kindergarten",
+  "label": "Kindergarten",
+  "group": "education",
+  "tagsAny": [
+    { "k": "amenity", "v": "kindergarten" }
+  ]
+},
+{
+  "id": "edu_university",
+  "label": "University",
+  "group": "education",
+  "tagsAny": [
+    { "k": "amenity", "v": "university" }
+  ]
+},
+    {
+  "id": "health_clinic",
+  "label": "Clinic",
+  "group": "health",
+  "tagsAny": [
+    { "k": "amenity", "v": "clinic" },
+    { "k": "healthcare", "v": "clinic" },
+    { "k": "healthcare", "v": "centre" }
+  ]
+},
+    { "id": "office_company", "label": "Company Office", "group": "professional_office", "tagsAny": [ { "k": "office", "v": "company" } ] },
+    { "id": "office_lawyer", "label": "Lawyer", "group": "professional_office", "tagsAny": [ { "k": "office", "v": "lawyer" } ] },
+    { "id": "office_accountant", "label": "Accountant", "group": "professional_office", "tagsAny": [ { "k": "office", "v": "accountant" } ] },
+    { "id": "office_real_estate", "label": "Real Estate Office", "group": "professional_office", "tagsAny": [ { "k": "office", "v": "estate_agent" } ] },
+
+    { "id": "beauty_hairdresser", "label": "Hairdresser", "group": "beauty", "tagsAny": [ { "k": "shop", "v": "hairdresser" } ] },
+    { "id": "beauty_salon", "label": "Beauty Salon", "group": "beauty", "tagsAny": [ { "k": "shop", "v": "beauty" } ] },
+    { "id": "beauty_spa", "label": "Spa", "group": "beauty", "tagsAny": [ { "k": "leisure", "v": "spa" } ] }
+  ]
+}

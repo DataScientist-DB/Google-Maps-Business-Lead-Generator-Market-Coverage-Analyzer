@@ -1,0 +1,136 @@
+{
+  "title": "Actor #7 - GeoLead Catchment Suite (B2B + GIS) - Input",
+  "description": "Extract entities from directories (Actor #6), geocode if needed, run catchment analysis (Actor #5), and output merged GeoLeads dataset.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "pipelineMode": {
+      "title": "Pipeline mode",
+      "description": "directory_to_catchment = run Actor #6 then geocode then Actor #5. catchment_only = use provided POIs directly.",
+      "type": "string",
+      "default": "directory_to_catchment",
+      "editor": "select",
+      "enum": ["directory_to_catchment", "catchment_only"],
+      "serviceCategoryGroups": {
+  "title": "Service category groups (JSON or list)",
+  "type": "string",
+  "editor": "textfield",
+  "default": "[\"food_beverage\",\"health\"]",
+  "description": "Select Level-1 groups. Actor will expand them to leaf categories from the catalog."
+}
+
+    },
+
+    "startUrls": {
+      "title": "Directory / map URLs (for directory_to_catchment)",
+      "description": "Directory/map pages to extract business entities from (Actor #6).",
+      "type": "array",
+      "editor": "requestListSources",
+      "default": [{ "url": "https://regenerationcanada.org/en/map/" }],
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": { "type": "string", "title": "URL" },
+          "method": { "type": "string", "title": "Method", "default": "GET" },
+          "headers": { "type": "object", "title": "Headers", "additionalProperties": true },
+          "userData": { "type": "object", "title": "User data", "additionalProperties": true }
+        },
+        "required": ["url"],
+        "additionalProperties": true
+      }
+    },
+
+    "pois": {
+      "title": "POIs (for catchment_only)",
+      "description": "Provide POIs directly (name + lat/lng or address). If lat/lng missing and geocoding is enabled, Actor #7 will geocode them.",
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "object",
+        "properties": {
+          "entity_name": { "type": "string", "title": "Entity name" },
+          "address": { "type": "string", "title": "Address" },
+          "location": { "type": "string", "title": "Location (city/region)" },
+          "lat": { "type": "number", "title": "Latitude" },
+          "lng": { "type": "number", "title": "Longitude" },
+          "website": { "type": "string", "title": "Website" },
+          "email": { "type": "string", "title": "Email" },
+          "phone": { "type": "string", "title": "Phone" },
+          "source_url": { "type": "string", "title": "Source URL" },
+          "profile_url": { "type": "string", "title": "Profile URL" }
+        },
+        "additionalProperties": true
+      }
+    },
+
+    "enableGeocoding": {
+      "title": "Enable geocoding when lat/lng missing",
+      "type": "boolean",
+      "default": true
+    },
+
+    "geocodeProvider": {
+      "title": "Geocoding provider",
+      "type": "string",
+      "default": "nominatim",
+      "editor": "select",
+      "enum": ["nominatim"]
+    },
+
+    "categories": {
+      "title": "Service categories (catchment)",
+      "description": "Categories used by Actor #5 (e.g., pharmacy, school, supermarket).",
+      "type": "array",
+      "default": ["pharmacy", "school", "supermarket"],
+      "items": { "type": "string" }
+    },
+
+    "radii_m": {
+      "title": "Radii (meters)",
+      "description": "Catchment radii in meters (e.g., 500, 1000, 3000).",
+      "type": "array",
+      "default": [500, 1000, 3000],
+      "items": { "type": "integer", "minimum": 50, "maximum": 20000 }
+    },
+
+    "maxEntities": {
+      "title": "Max entities (safety cap)",
+      "type": "integer",
+      "default": 300,
+      "minimum": 1,
+      "maximum": 50000
+    },
+
+    "maxPages": {
+      "title": "Max pages (directory crawl safety cap)",
+      "type": "integer",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 1000
+    },
+
+    "outputCsv": { "title": "Export CSV", "type": "boolean", "default": true },
+    "outputXlsx": { "title": "Export XLSX", "type": "boolean", "default": true },
+
+    "debug": { "title": "Debug logging", "type": "boolean", "default": false },
+
+    "actor6Input": {
+      "title": "Advanced: Override input for Actor #6",
+      "description": "Optional raw input passed to Actor #6 (Directory & Map Data Extractor).",
+      "type": "object",
+      "default": {},
+      "additionalProperties": true
+    },
+
+    "actor5Input": {
+      "title": "Advanced: Override input for Actor #5",
+      "description": "Optional raw input passed to Actor #5 (Open Catchment Accessibility Analyzer).",
+      "type": "object",
+      "default": {},
+      "additionalProperties": true
+    }
+  },
+
+  "required": ["pipelineMode"],
+  "additionalProperties": true
+}

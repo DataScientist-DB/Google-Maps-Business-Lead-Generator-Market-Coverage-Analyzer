@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "google-maps-osm-lead-generator-market-analyzer",
+  "title": "Google Maps Business Lead Generator & Market Coverage Analyzer",
+  "description": "Generate business leads and analyze market coverage using Google Maps and OpenStreetMap data. The Actor discovers nearby business entities, evaluates service accessibility, and classifies market coverage across custom catchment areas.",
+  "version": "0.9",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./INPUT_SCHEMA.json",
+  "output": "./OUTPUT_SCHEMA.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

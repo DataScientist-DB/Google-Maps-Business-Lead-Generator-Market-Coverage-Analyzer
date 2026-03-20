@@ -1,0 +1,111 @@
+radius_m,category_group_name,category_name,services_count,nearest_distance_m,density_per_sqkm,coverage_status,accessibility_score
+300,FOOD & BEVERAGE,Restaurant,0,408,0.0,gap,0
+300,FOOD & BEVERAGE,Fast Food,2,67,7.074,limited,69
+300,FOOD & BEVERAGE,Cafe,0,1443,0.0,gap,0
+300,FOOD & BEVERAGE,Bar / Pub,0,1641,0.0,gap,0
+300,DAILY RETAIL,Supermarket,1,56,3.537,limited,54
+300,DAILY RETAIL,Convenience Store,0,,0.0,gap,0
+300,DAILY RETAIL,Grocery,0,,0.0,gap,0
+300,DAILY RETAIL,Bakery,0,,0.0,gap,0
+300,HEALTH,Pharmacy,0,,0.0,gap,0
+300,HEALTH,Clinic,0,,0.0,gap,0
+300,HEALTH,Hospital,0,2424,0.0,gap,0
+300,HEALTH,Dentist,0,,0.0,gap,0
+300,EDUCATION,School,0,562,0.0,gap,0
+300,EDUCATION,Kindergarten,0,,0.0,gap,0
+300,EDUCATION,University,0,,0.0,gap,0
+300,PROFESSIONAL / OFFICE,Company Office,0,,0.0,gap,0
+300,PROFESSIONAL / OFFICE,Lawyer,0,,0.0,gap,0
+300,PROFESSIONAL / OFFICE,Accountant,0,,0.0,gap,0
+300,PROFESSIONAL / OFFICE,Real Estate Office,0,,0.0,gap,0
+300,BEAUTY,Hairdresser,0,,0.0,gap,0
+300,BEAUTY,Beauty Salon,0,,0.0,gap,0
+300,BEAUTY,Spa,0,,0.0,gap,0
+500,FOOD & BEVERAGE,Restaurant,2,408,2.546,limited,62
+500,FOOD & BEVERAGE,Fast Food,3,67,3.82,moderate,84
+500,FOOD & BEVERAGE,Cafe,0,1443,0.0,gap,0
+500,FOOD & BEVERAGE,Bar / Pub,0,1641,0.0,gap,0
+500,DAILY RETAIL,Supermarket,1,56,1.273,limited,54
+500,DAILY RETAIL,Convenience Store,0,,0.0,gap,0
+500,DAILY RETAIL,Grocery,0,,0.0,gap,0
+500,DAILY RETAIL,Bakery,0,,0.0,gap,0
+500,HEALTH,Pharmacy,0,,0.0,gap,0
+500,HEALTH,Clinic,0,,0.0,gap,0
+500,HEALTH,Hospital,0,2424,0.0,gap,0
+500,HEALTH,Dentist,0,,0.0,gap,0
+500,EDUCATION,School,0,562,0.0,gap,0
+500,EDUCATION,Kindergarten,0,,0.0,gap,0
+500,EDUCATION,University,0,,0.0,gap,0
+500,PROFESSIONAL / OFFICE,Company Office,0,,0.0,gap,0
+500,PROFESSIONAL / OFFICE,Lawyer,0,,0.0,gap,0
+500,PROFESSIONAL / OFFICE,Accountant,0,,0.0,gap,0
+500,PROFESSIONAL / OFFICE,Real Estate Office,0,,0.0,gap,0
+500,BEAUTY,Hairdresser,0,,0.0,gap,0
+500,BEAUTY,Beauty Salon,0,,0.0,gap,0
+500,BEAUTY,Spa,0,,0.0,gap,0
+1000,FOOD & BEVERAGE,Restaurant,5,408,1.592,moderate,100
+1000,FOOD & BEVERAGE,Fast Food,8,67,2.546,strong,100
+1000,FOOD & BEVERAGE,Cafe,0,1443,0.0,gap,0
+1000,FOOD & BEVERAGE,Bar / Pub,0,1641,0.0,gap,0
+1000,DAILY RETAIL,Supermarket,1,56,0.318,limited,54
+1000,DAILY RETAIL,Convenience Store,0,,0.0,gap,0
+1000,DAILY RETAIL,Grocery,0,,0.0,gap,0
+1000,DAILY RETAIL,Bakery,0,,0.0,gap,0
+1000,HEALTH,Pharmacy,0,,0.0,gap,0
+1000,HEALTH,Clinic,0,,0.0,gap,0
+1000,HEALTH,Hospital,0,2424,0.0,gap,0
+1000,HEALTH,Dentist,0,,0.0,gap,0
+1000,EDUCATION,School,4,562,1.273,moderate,89
+1000,EDUCATION,Kindergarten,0,,0.0,gap,0
+1000,EDUCATION,University,0,,0.0,gap,0
+1000,PROFESSIONAL / OFFICE,Company Office,0,,0.0,gap,0
+1000,PROFESSIONAL / OFFICE,Lawyer,0,,0.0,gap,0
+1000,PROFESSIONAL / OFFICE,Accountant,0,,0.0,gap,0
+1000,PROFESSIONAL / OFFICE,Real Estate Office,0,,0.0,gap,0
+1000,BEAUTY,Hairdresser,0,,0.0,gap,0
+1000,BEAUTY,Beauty Salon,0,,0.0,gap,0
+1000,BEAUTY,Spa,0,,0.0,gap,0
+1500,FOOD & BEVERAGE,Restaurant,6,408,0.849,strong,100
+1500,FOOD & BEVERAGE,Fast Food,8,67,1.132,strong,100
+1500,FOOD & BEVERAGE,Cafe,1,1443,0.141,limited,26
+1500,FOOD & BEVERAGE,Bar / Pub,0,1641,0.0,gap,0
+1500,DAILY RETAIL,Supermarket,1,56,0.141,limited,54
+1500,DAILY RETAIL,Convenience Store,0,,0.0,gap,0
+1500,DAILY RETAIL,Grocery,0,,0.0,gap,0
+1500,DAILY RETAIL,Bakery,0,,0.0,gap,0
+1500,HEALTH,Pharmacy,0,,0.0,gap,0
+1500,HEALTH,Clinic,0,,0.0,gap,0
+1500,HEALTH,Hospital,0,2424,0.0,gap,0
+1500,HEALTH,Dentist,0,,0.0,gap,0
+1500,EDUCATION,School,6,562,0.849,strong,100
+1500,EDUCATION,Kindergarten,0,,0.0,gap,0
+1500,EDUCATION,University,0,,0.0,gap,0
+1500,PROFESSIONAL / OFFICE,Company Office,0,,0.0,gap,0
+1500,PROFESSIONAL / OFFICE,Lawyer,0,,0.0,gap,0
+1500,PROFESSIONAL / OFFICE,Accountant,0,,0.0,gap,0
+1500,PROFESSIONAL / OFFICE,Real Estate Office,0,,0.0,gap,0
+1500,BEAUTY,Hairdresser,0,,0.0,gap,0
+1500,BEAUTY,Beauty Salon,0,,0.0,gap,0
+1500,BEAUTY,Spa,0,,0.0,gap,0
+2000,FOOD & BEVERAGE,Restaurant,10,408,0.796,strong,100
+2000,FOOD & BEVERAGE,Fast Food,13,67,1.035,strong,100
+2000,FOOD & BEVERAGE,Cafe,2,1443,0.159,limited,41
+2000,FOOD & BEVERAGE,Bar / Pub,1,1641,0.08,limited,22
+2000,DAILY RETAIL,Supermarket,2,56,0.159,limited,69
+2000,DAILY RETAIL,Convenience Store,0,,0.0,gap,0
+2000,DAILY RETAIL,Grocery,0,,0.0,gap,0
+2000,DAILY RETAIL,Bakery,0,,0.0,gap,0
+2000,HEALTH,Pharmacy,0,,0.0,gap,0
+2000,HEALTH,Clinic,0,,0.0,gap,0
+2000,HEALTH,Hospital,0,2424,0.0,gap,0
+2000,HEALTH,Dentist,0,,0.0,gap,0
+2000,EDUCATION,School,13,562,1.035,strong,100
+2000,EDUCATION,Kindergarten,0,,0.0,gap,0
+2000,EDUCATION,University,0,,0.0,gap,0
+2000,PROFESSIONAL / OFFICE,Company Office,0,,0.0,gap,0
+2000,PROFESSIONAL / OFFICE,Lawyer,0,,0.0,gap,0
+2000,PROFESSIONAL / OFFICE,Accountant,0,,0.0,gap,0
+2000,PROFESSIONAL / OFFICE,Real Estate Office,0,,0.0,gap,0
+2000,BEAUTY,Hairdresser,0,,0.0,gap,0
+2000,BEAUTY,Beauty Salon,0,,0.0,gap,0
+2000,BEAUTY,Spa,0,,0.0,gap,0

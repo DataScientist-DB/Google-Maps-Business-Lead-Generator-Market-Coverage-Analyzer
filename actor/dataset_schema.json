@@ -1,0 +1,93 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "anchor_name": {
+        "type": "string",
+        "title": "Anchor name"
+      },
+      "anchor_lat": {
+        "type": "number",
+        "title": "Anchor latitude"
+      },
+      "anchor_lng": {
+        "type": "number",
+        "title": "Anchor longitude"
+      },
+      "radius_m": {
+        "type": "integer",
+        "title": "Radius (meters)"
+      },
+
+      "entity_name": {
+        "type": "string",
+        "title": "Business name"
+      },
+      "category": {
+        "type": "string",
+        "title": "Business category"
+      },
+      "address": {
+        "type": "string",
+        "title": "Address"
+      },
+      "lat": {
+        "type": "number",
+        "title": "Business latitude"
+      },
+      "lng": {
+        "type": "number",
+        "title": "Business longitude"
+      },
+
+      "website": {
+        "type": "string",
+        "title": "Website"
+      },
+      "email": {
+        "type": "string",
+        "title": "Email"
+      },
+      "phone": {
+        "type": "string",
+        "title": "Phone"
+      },
+
+      "rating": {
+        "type": "number",
+        "title": "Rating"
+      },
+      "reviews_count": {
+        "type": "integer",
+        "title": "Reviews count"
+      },
+
+      "source_url": {
+        "type": "string",
+        "title": "Source URL"
+      },
+      "profile_url": {
+        "type": "string",
+        "title": "Profile URL"
+      },
+
+      "match_quality": {
+        "type": "string",
+        "title": "Match quality",
+        "description": "exact | likely | ambiguous"
+      },
+      "enrichment_status": {
+        "type": "string",
+        "title": "Enrichment status",
+        "description": "enriched | partial | failed | skipped"
+      }
+    },
+    "required": [
+      "anchor_name",
+      "radius_m",
+      "entity_name"
+    ],
+    "additionalProperties": false
+  }
+}

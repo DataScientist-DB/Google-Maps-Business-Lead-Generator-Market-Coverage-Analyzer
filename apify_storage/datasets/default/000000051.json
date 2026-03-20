@@ -1,0 +1,21 @@
+{
+  "study_name": "Planning Demo",
+  "anchor_id": "A1",
+  "anchor_name": "Study Center",
+  "anchor_type": "origin",
+  "anchor_lat": 34.2011,
+  "anchor_lon": -118.4148,
+  "radius_m": 1000,
+  "category_group": "daily_retail",
+  "category_group_name": "DAILY RETAIL",
+  "category_id": "retail_grocery",
+  "category_name": "Grocery",
+  "services_count": 0,
+  "nearest_distance_m": null,
+  "coverage_status": "gap",
+  "coverage_adequate": false,
+  "radius_km": 1.0,
+  "nearest_distance_km": null,
+  "service_density_per_sqkm": 0.0,
+  "accessibility_score": 0
+}

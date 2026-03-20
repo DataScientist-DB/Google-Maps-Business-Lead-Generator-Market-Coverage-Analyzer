@@ -1,0 +1,19 @@
+{
+  "study_name": "Planning Demo",
+  "anchor_id": "A1",
+  "anchor_name": "Study Center",
+  "anchor_type": "origin",
+  "anchor_lat": 34.2011,
+  "anchor_lon": -118.4148,
+  "radius_m": 1000,
+  "category_group": "daily_retail",
+  "category_group_name": "DAILY RETAIL",
+  "category_id": "retail_convenience",
+  "category_name": "Convenience Store",
+  "poi_osm_type": null,
+  "poi_osm_id": null,
+  "poi_name": "Elite Market & Bakery",
+  "poi_lat": 34.1936129,
+  "poi_lon": -118.413347,
+  "source": "osm"
+}

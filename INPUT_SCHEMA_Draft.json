@@ -1,0 +1,188 @@
+{
+  "title": "Actor #7 - GeoLead Catchment Suite (B2B + GIS) - Input",
+  "description": "Extract entities from directories (Actor #6), geocode if needed, run catchment analysis (Actor #5), and output merged GeoLeads dataset.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "pipelineMode": {
+      "title": "Pipeline mode",
+      "description": "directory_to_catchment = run Actor #6 then geocode then Actor #5. catchment_only = use provided POIs directly.",
+      "type": "string",
+      "default": "directory_to_catchment",
+      "editor": "select",
+      "enum": ["directory_to_catchment", "catchment_only"]
+    },
+
+    "startUrls": {
+      "title": "Directory / map URLs (for directory_to_catchment)",
+      "description": "Directory/map pages to extract business entities from (Actor #6).",
+      "type": "array",
+      "editor": "requestListSources",
+      "default": [{ "url": "https://regenerationcanada.org/en/map/" }],
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": { "type": "string", "title": "URL" },
+          "method": { "type": "string", "title": "Method", "default": "GET" },
+          "headers": { "type": "object", "title": "Headers", "additionalProperties": true },
+          "userData": { "type": "object", "title": "User data", "additionalProperties": true }
+        },
+        "required": ["url"],
+        "additionalProperties": true
+      }
+    },
+
+    "pois": {
+      "title": "POIs (for catchment_only)",
+      "description": "Provide POIs directly (name + lat/lng or address). If lat/lng missing and geocoding is enabled, Actor #7 will geocode them.",
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "object",
+        "properties": {
+          "entity_name": { "type": "string", "title": "Entity name" },
+          "address": { "type": "string", "title": "Address" },
+          "location": { "type": "string", "title": "Location (city/region)" },
+          "lat": { "type": "number", "title": "Latitude" },
+          "lng": { "type": "number", "title": "Longitude" },
+          "website": { "type": "string", "title": "Website" },
+          "email": { "type": "string", "title": "Email" },
+          "phone": { "type": "string", "title": "Phone" },
+          "source_url": { "type": "string", "title": "Source URL" },
+          "profile_url": { "type": "string", "title": "Profile URL" }
+        },
+        "additionalProperties": true
+      }
+    },
+
+    "joinKey": {
+      "title": "Join key",
+      "description": "Recommended: latlng (joins by anchor_lat/anchor_lon from Actor #5). Use website only if you also store website in catchment results (usually not).",
+      "type": "string",
+      "default": "latlng",
+      "editor": "select",
+      "enum": ["latlng", "website", "name_location"]
+    },
+
+    "enableGeocoding": {
+      "title": "Enable geocoding when lat/lng missing",
+      "description": "If true, Actor #7 will geocode entities/POIs missing coordinates (common for Actor #6 outputs).",
+      "type": "boolean",
+      "default": true
+    },
+
+    "geocodeProvider": {
+      "title": "Geocoding provider",
+      "description": "nominatim = free OSM geocoder. Use your own provider later if needed.",
+      "type": "string",
+      "default": "nominatim",
+      "editor": "select",
+      "enum": ["nominatim"]
+    },
+
+    "geocodeCountryCodes": {
+      "title": "Geocode country codes (optional)",
+      "description": "Optional Nominatim country restriction, e.g., 'ca' or 'us'. Leave empty for global.",
+      "type": "string",
+      "default": "",
+      "editor": "textfield"
+    },
+
+    "categories": {
+      "title": "Service categories (catchment)",
+      "description": "Categories used by Actor #5 (e.g., pharmacy, school, supermarket).",
+      "type": "array",
+      "default": ["pharmacy", "school", "supermarket"],
+      "items": { "type": "string" }
+    },
+
+    "radii_m": {
+      "title": "Radii (meters)",
+      "description": "Catchment radii in meters (e.g., 500, 1000, 3000) matching Actor #5 outputs.",
+      "type": "array",
+      "default": [500, 1000, 3000],
+      "items": { "type": "integer", "minimum": 50, "maximum": 20000 }
+    },
+
+    "actor5BatchSize": {
+      "title": "Actor #5 batch size",
+      "description": "How many anchors to send per Actor #5 run. 1 is safest (small bbox, fewer Overpass failures). Increase for speed only if stable.",
+      "type": "integer",
+      "default": 1,
+      "minimum": 1,
+      "maximum": 50
+    },
+
+    "actor5FailFast": {
+      "title": "Fail fast on Actor #5 errors",
+      "description": "If true, stop the whole run when Actor #5 fails. If false, keep partial output rows without catchment columns filled.",
+      "type": "boolean",
+      "default": false
+    },
+
+    "ensureExpectedCatchmentColumns": {
+      "title": "Always include catchment columns",
+      "description": "If true, Actor #7 pre-creates catchment_* columns for all (radii x categories) so CSV/XLSX always has stable headers.",
+      "type": "boolean",
+      "default": true
+    },
+
+    "maxEntities": {
+      "title": "Max entities (safety cap)",
+      "description": "Limits number of POIs sent to geocoding and catchment analysis.",
+      "type": "integer",
+      "default": 300,
+      "minimum": 1,
+      "maximum": 50000
+    },
+
+    "maxPages": {
+      "title": "Max pages (directory crawl safety cap)",
+      "description": "Passed to Actor #6 unless overridden.",
+      "type": "integer",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 1000
+    },
+
+    "outputCsv": {
+      "title": "Export CSV",
+      "description": "Generate output.csv in the run output (in addition to dataset).",
+      "type": "boolean",
+      "default": true
+    },
+
+    "outputXlsx": {
+      "title": "Export XLSX",
+      "description": "Generate output.xlsx in the run output (in addition to dataset).",
+      "type": "boolean",
+      "default": true
+    },
+
+    "debug": {
+      "title": "Debug logging",
+      "description": "Verbose logs for troubleshooting join/geocode/catchment.",
+      "type": "boolean",
+      "default": false
+    },
+
+    "actor6Input": {
+      "title": "Advanced: Override input for Actor #6",
+      "description": "Optional raw input passed to Actor #6 (Directory & Map Data Extractor).",
+      "type": "object",
+      "default": {},
+      "additionalProperties": true
+    },
+
+    "actor5Input": {
+      "title": "Advanced: Override input for Actor #5",
+      "description": "Optional raw input passed to Actor #5 (Open Catchment Accessibility Analyzer). NOTE: Actor #7 will override 'anchors' internally.",
+      "type": "object",
+      "default": {},
+      "additionalProperties": true
+    }
+  },
+
+  "required": ["pipelineMode"],
+  "additionalProperties": true
+}

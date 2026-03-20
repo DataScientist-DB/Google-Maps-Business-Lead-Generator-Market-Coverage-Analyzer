@@ -1,0 +1,51 @@
+{
+  "schema_version": "ai_ready_v1",
+  "actor_title": "Google Maps & OSM Lead Generator + Market Coverage Analyzer",
+  "study": {
+    "study_name": "Planning Demo",
+    "source": "openstreetmap",
+    "generated_at": "2026-02-11T00:00:00Z"
+  },
+  "anchors": [
+    {
+      "anchor_id": "A1",
+      "anchor_name": "Study Center",
+      "anchor_type": "origin",
+      "anchor_lat": 34.2011,
+      "anchor_lon": -118.4148,
+      "insights": [
+        {
+          "radius_m": 500,
+          "category_id": "food_restaurant",
+          "category_name": "Restaurant",
+          "services_count": 2,
+          "nearest_distance_m": 408,
+          "coverage_status": "adequate",
+          "recommendation": "Restaurant coverage within 500m is adequate. Consider differentiation rather than density expansion."
+        }
+      ],
+      "top_entities": [
+        {
+          "entity_id": "node:5256303421",
+          "entity_name": "Denny's",
+          "distance_m": 432,
+          "business_type": "restaurant",
+          "phone": "",
+          "email": "",
+          "website": "",
+          "brand": "Denny's",
+          "osm_class_key": "amenity",
+          "osm_class_value": "restaurant"
+        }
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "A1_restaurant_500m",
+      "chunk_type": "coverage_summary",
+      "text": "Anchor A1 (Study Center): Restaurant coverage within 500m is adequate (services_count=2, nearest_distance=408m).",
+      "tags": ["anchor:A1", "category:food_restaurant", "radius:500m", "coverage:adequate"]
+    }
+  ]
+}

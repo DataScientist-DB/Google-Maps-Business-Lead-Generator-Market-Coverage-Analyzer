@@ -1,0 +1,21 @@
+{
+  "study_name": "Planning Demo",
+  "anchor_id": "A1",
+  "anchor_name": "Study Center",
+  "anchor_type": "origin",
+  "anchor_lat": 34.2011,
+  "anchor_lon": -118.4148,
+  "radius_m": 2000,
+  "category_group": "food_beverage",
+  "category_group_name": "FOOD & BEVERAGE",
+  "category_id": "food_restaurant",
+  "category_name": "Restaurant",
+  "services_count": 10,
+  "nearest_distance_m": 408,
+  "coverage_status": "strong",
+  "coverage_adequate": true,
+  "radius_km": 2.0,
+  "nearest_distance_km": 0.408,
+  "service_density_per_sqkm": 0.796,
+  "accessibility_score": 100
+}

@@ -1,0 +1,43 @@
+{
+  "actorSpecification": 1,
+  "title": "Google Maps Business Lead Generator & Market Coverage Analyzer",
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "study_name": { "title": "Study name", "type": "string" },
+      "anchor_id": { "title": "Anchor ID", "type": "string" },
+      "anchor_name": { "title": "Anchor name", "type": "string" },
+      "anchor_type": { "title": "Anchor type", "type": "string" },
+      "anchor_lat": { "title": "Anchor latitude", "type": "number" },
+      "anchor_lon": { "title": "Anchor longitude", "type": "number" },
+      "radius_m": { "title": "Radius (m)", "type": "integer" },
+      "category_group": { "title": "Category group ID", "type": "string" },
+      "category_group_name": { "title": "Category group name", "type": "string" },
+      "category_id": { "title": "Category ID", "type": "string" },
+      "category_name": { "title": "Category name", "type": "string" },
+      "services_count": { "title": "Services count", "type": "integer" },
+      "nearest_distance_m": { "title": "Nearest distance (m)", "type": ["integer", "null"] },
+      "coverage_status": { "title": "Coverage status", "type": "string" },
+      "coverage_adequate": { "title": "Coverage adequate", "type": "boolean" }
+    },
+    "required": [
+      "study_name",
+      "anchor_id",
+      "anchor_name",
+      "anchor_type",
+      "anchor_lat",
+      "anchor_lon",
+      "radius_m",
+      "category_group",
+      "category_group_name",
+      "category_id",
+      "category_name",
+      "services_count",
+      "coverage_status",
+      "coverage_adequate"
+    ],
+    "additionalProperties": true
+  },
+  "views": {}
+}

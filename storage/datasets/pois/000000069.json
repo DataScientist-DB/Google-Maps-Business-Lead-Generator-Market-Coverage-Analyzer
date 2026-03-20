@@ -1,0 +1,19 @@
+{
+  "study_name": "Planning Demo",
+  "anchor_id": "A1",
+  "anchor_name": "Study Center",
+  "anchor_type": "origin",
+  "anchor_lat": 34.2011,
+  "anchor_lon": -118.4148,
+  "radius_m": 2000,
+  "category_group": "education",
+  "category_group_name": "EDUCATION",
+  "category_id": "edu_school",
+  "category_name": "School",
+  "poi_osm_type": null,
+  "poi_osm_id": null,
+  "poi_name": "Saint Jane Frances School",
+  "poi_lat": 34.1874316,
+  "poi_lon": -118.415682,
+  "source": "osm"
+}

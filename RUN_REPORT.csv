@@ -1,0 +1,2 @@
+idx,input_key,ok,items,seconds,err
+1,https://www.yelp.com/search?find_desc=coffee&find_loc=San+Francisco%2C+CA,True,1,27.951,

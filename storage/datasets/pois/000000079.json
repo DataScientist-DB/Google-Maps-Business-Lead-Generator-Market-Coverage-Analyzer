@@ -1,0 +1,19 @@
+{
+  "study_name": "Planning Demo",
+  "anchor_id": "A1",
+  "anchor_name": "Study Center",
+  "anchor_type": "origin",
+  "anchor_lat": 34.2011,
+  "anchor_lon": -118.4148,
+  "radius_m": 2000,
+  "category_group": "beauty",
+  "category_group_name": "BEAUTY",
+  "category_id": "beauty_salon",
+  "category_name": "Beauty Salon",
+  "poi_osm_type": null,
+  "poi_osm_id": null,
+  "poi_name": "El Prestigio",
+  "poi_lat": 34.1868555,
+  "poi_lon": -118.4122339,
+  "source": "osm"
+}

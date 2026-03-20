@@ -1,0 +1,59 @@
+{
+  "title": "Actor #7 - GeoLead Catchment Suite (B2B + GIS) - Output",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "source_url": { "type": "string", "description": "Directory/map source URL (from Actor #6)." },
+    "profile_url": { "type": "string", "description": "Entity profile page URL (from Actor #6)." },
+
+    "entity_name": { "type": "string", "description": "Business/entity name (from Actor #6)." },
+    "location": { "type": "string", "description": "City/region text (from Actor #6)." },
+    "address": { "type": "string", "description": "Full address string (from Actor #6)." },
+
+    "website": { "type": "string", "description": "Website/domain (from Actor #6)." },
+    "email": { "type": "string", "description": "Org-level email if available (from Actor #6)." },
+    "phone": { "type": "string", "description": "Org-level phone if available (from Actor #6)." },
+
+    "lat": { "type": "number", "description": "Latitude after extraction/geocoding." },
+    "lng": { "type": "number", "description": "Longitude after extraction/geocoding." },
+
+    "geocode_applied": { "type": "boolean", "description": "True if Actor #7 geocoded missing coordinates." },
+    "geocode_provider": { "type": "string", "description": "Geocoder used (e.g., nominatim)." },
+    "geocode_confidence": { "type": "string", "description": "Optional: address/city/partial." },
+
+    "join_key": { "type": "string", "description": "Internal join key used (latlng/website/name_location)." },
+
+    "catchment_type": { "type": "string", "description": "Catchment method used by Actor #5 (e.g., distance)." },
+
+    "catchment_500m_pharmacy_count": { "type": "integer" },
+    "catchment_500m_pharmacy_adequate": { "type": "boolean" },
+    "catchment_500m_school_count": { "type": "integer" },
+    "catchment_500m_school_adequate": { "type": "boolean" },
+    "catchment_500m_supermarket_count": { "type": "integer" },
+    "catchment_500m_supermarket_adequate": { "type": "boolean" },
+
+    "catchment_1000m_pharmacy_count": { "type": "integer" },
+    "catchment_1000m_pharmacy_adequate": { "type": "boolean" },
+    "catchment_1000m_school_count": { "type": "integer" },
+    "catchment_1000m_school_adequate": { "type": "boolean" },
+    "catchment_1000m_supermarket_count": { "type": "integer" },
+    "catchment_1000m_supermarket_adequate": { "type": "boolean" },
+
+    "catchment_3000m_pharmacy_count": { "type": "integer" },
+    "catchment_3000m_pharmacy_adequate": { "type": "boolean" },
+    "catchment_3000m_school_count": { "type": "integer" },
+    "catchment_3000m_school_adequate": { "type": "boolean" },
+    "catchment_3000m_supermarket_count": { "type": "integer" },
+    "catchment_3000m_supermarket_adequate": { "type": "boolean" },
+
+    "coverage_any_adequate": { "type": "boolean", "description": "True if any catchment_..._adequate is true." },
+    "services_total_all": { "type": "integer", "description": "Sum of all services_count across all radii/categories (optional KPI)." },
+
+    "status": { "type": "string", "description": "ok / partial / failed." },
+    "error": { "type": "string", "description": "Error message if failed." },
+
+    "lastSeenAt": { "type": "string", "description": "ISO timestamp when merged output was created." }
+  },
+  "required": ["entity_name"],
+  "additionalProperties": true
+}

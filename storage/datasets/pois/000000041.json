@@ -1,0 +1,19 @@
+{
+  "study_name": "Planning Demo",
+  "anchor_id": "A1",
+  "anchor_name": "Study Center",
+  "anchor_type": "origin",
+  "anchor_lat": 34.2011,
+  "anchor_lon": -118.4148,
+  "radius_m": 2000,
+  "category_group": "food_beverage",
+  "category_group_name": "FOOD & BEVERAGE",
+  "category_id": "food_fast_food",
+  "category_name": "Fast Food",
+  "poi_osm_type": null,
+  "poi_osm_id": null,
+  "poi_name": "Domino's",
+  "poi_lat": 34.2015318,
+  "poi_lon": -118.4142253,
+  "source": "osm"
+}

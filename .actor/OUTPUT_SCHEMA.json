@@ -1,0 +1,32 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Google Maps Business Lead Generator & Market Coverage Analyzer — Output",
+  "description": "Links to exported CSV/XLSX files saved to the default key-value store.",
+  "type": "object",
+  "properties": {
+    "entities_within_radius_csv": {
+      "type": "string",
+      "title": "entities_within_radius.csv",
+      "description": "Download CSV export (entities within radius).",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/entities_within_radius.csv"
+    },
+    "entities_within_radius_xlsx": {
+      "type": "string",
+      "title": "entities_within_radius.xlsx",
+      "description": "Download XLSX export (entities within radius).",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/entities_within_radius.xlsx"
+    },
+    "catchment_metrics_csv": {
+      "type": "string",
+      "title": "catchment_metrics.csv",
+      "description": "Download CSV export (catchment metrics).",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/catchment_metrics.csv"
+    },
+    "catchment_metrics_xlsx": {
+      "type": "string",
+      "title": "catchment_metrics.xlsx",
+      "description": "Download XLSX export (catchment metrics).",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/catchment_metrics.xlsx"
+    }
+  }
+}

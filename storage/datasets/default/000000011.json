@@ -1,0 +1,21 @@
+{
+  "study_name": "Healthcare Coverage Demo",
+  "anchor_id": "A1",
+  "anchor_name": "Boston Medical Area",
+  "anchor_type": "origin",
+  "anchor_lat": 42.3601,
+  "anchor_lon": -71.0589,
+  "radius_m": 2000,
+  "category_group": "health",
+  "category_group_name": "HEALTH",
+  "category_id": "health_hospital",
+  "category_name": "Hospital",
+  "services_count": 6,
+  "nearest_distance_m": 701,
+  "coverage_status": "strong",
+  "coverage_adequate": true,
+  "radius_km": 2.0,
+  "nearest_distance_km": 0.701,
+  "service_density_per_sqkm": 0.477,
+  "accessibility_score": 100
+}

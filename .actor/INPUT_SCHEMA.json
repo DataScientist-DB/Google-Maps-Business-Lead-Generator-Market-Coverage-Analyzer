@@ -1,0 +1,103 @@
+{
+  "title": "Google Maps Business Lead Generator & Market Coverage Analyzer — Input",
+  "description": "Configure anchor locations, radii, and service category groups to extract businesses and services, generate lead datasets, and analyze market coverage and accessibility within custom catchment areas.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "studyName": {
+      "title": "Study name",
+      "description": "A label stored in outputs for grouping runs and reports.",
+      "type": "string",
+      "editor": "textfield",
+      "default": "Planning Demo"
+    },
+    "anchors": {
+      "title": "Anchors (JSON array)",
+      "description": "Paste a JSON array of anchor locations.",
+      "type": "string",
+      "editor": "textarea",
+      "default": "[{\"anchor_id\":\"A1\",\"anchor_name\":\"Study Center\",\"anchor_type\":\"origin\",\"lat\":34.2011,\"lon\":-118.4148}]"
+    },
+    "radiiMeters": {
+      "title": "Radii in meters (JSON array)",
+      "description": "JSON array of radii in meters. Example: [300,500,1000,1500,2000]",
+      "type": "string",
+      "editor": "textfield",
+      "default": "[300,500,1000,1500,2000]"
+    },
+    "serviceCategoryGroups": {
+      "title": "Service category groups (JSON array)",
+      "description": "JSON array of category group IDs from category_catalog.json.",
+      "type": "string",
+      "editor": "textarea",
+      "default": "[\"food_beverage\",\"daily_retail\",\"health\",\"education\",\"beauty\",\"professional_office\"]"
+    },
+    "serviceCategories": {
+      "title": "Specific categories (optional) (JSON array)",
+      "description": "Optional JSON array of leaf category IDs. Leave [] to use group-based selection only.",
+      "type": "string",
+      "editor": "textfield",
+      "default": "[]"
+    },
+    "strictMode": {
+      "title": "Strict mode",
+      "description": "If enabled, keeps only elements that match the catalog tagsAny rules.",
+      "type": "boolean",
+      "editor": "checkbox",
+      "default": true
+    },
+    "outputMode": {
+      "title": "Output mode",
+      "description": "summary = market coverage metrics only. raw = also exports detailed POIs/entities within selected radii.",
+      "type": "string",
+      "editor": "select",
+      "default": "summary",
+      "enum": ["summary", "raw"]
+    },
+    "outputFormats": {
+      "title": "Output formats (JSON array)",
+      "description": "JSON array of output formats. Example: [\"dataset\",\"csv\",\"xlsx\",\"summaryJson\"]",
+      "type": "string",
+      "editor": "textfield",
+      "default": "[\"dataset\",\"csv\",\"summaryJson\"]"
+    },
+    "maxResultsPerCategory": {
+      "title": "Max results per category",
+      "description": "Limits Overpass results collected per leaf category.",
+      "type": "integer",
+      "editor": "number",
+      "default": 200,
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "timeLimitSeconds": {
+      "title": "Time limit (seconds)",
+      "description": "Runtime budget safeguard for fetching and analysis.",
+      "type": "integer",
+      "editor": "number",
+      "default": 240,
+      "minimum": 30,
+      "maximum": 3600
+    },
+    "overpassTimeoutSeconds": {
+      "title": "Overpass timeout (seconds)",
+      "description": "Overpass query timeout value.",
+      "type": "integer",
+      "editor": "number",
+      "default": 25,
+      "minimum": 10,
+      "maximum": 120
+    },
+    "requestTimeoutSeconds": {
+      "title": "HTTP request timeout (seconds)",
+      "description": "HTTP timeout per Overpass endpoint request.",
+      "type": "integer",
+      "editor": "number",
+      "default": 22,
+      "minimum": 8,
+      "maximum": 120
+    }
+  },
+  "required": ["anchors"],
+  "additionalProperties": true
+}

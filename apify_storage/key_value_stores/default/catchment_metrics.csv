@@ -1,0 +1,111 @@
+study_name,anchor_id,anchor_name,anchor_type,anchor_lat,anchor_lon,radius_m,category_group,category_group_name,category_id,category_name,services_count,nearest_distance_m,coverage_status,coverage_adequate,radius_km,nearest_distance_km,service_density_per_sqkm,accessibility_score
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,food_beverage,FOOD & BEVERAGE,food_restaurant,Restaurant,0,408,gap,False,0.3,0.408,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,food_beverage,FOOD & BEVERAGE,food_fast_food,Fast Food,2,67,limited,True,0.3,0.067,7.074,69
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,food_beverage,FOOD & BEVERAGE,food_cafe,Cafe,0,1443,gap,False,0.3,1.443,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,food_beverage,FOOD & BEVERAGE,food_bar_pub,Bar / Pub,0,1641,gap,False,0.3,1.641,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,daily_retail,DAILY RETAIL,retail_supermarket,Supermarket,1,56,limited,True,0.3,0.056,3.537,54
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,daily_retail,DAILY RETAIL,retail_convenience,Convenience Store,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,daily_retail,DAILY RETAIL,retail_grocery,Grocery,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,daily_retail,DAILY RETAIL,retail_bakery,Bakery,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,health,HEALTH,health_pharmacy,Pharmacy,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,health,HEALTH,health_clinic,Clinic,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,health,HEALTH,health_hospital,Hospital,0,2424,gap,False,0.3,2.424,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,health,HEALTH,health_dentist,Dentist,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,education,EDUCATION,edu_school,School,0,562,gap,False,0.3,0.562,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,education,EDUCATION,edu_kindergarten,Kindergarten,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,education,EDUCATION,edu_university,University,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,professional_office,PROFESSIONAL / OFFICE,office_company,Company Office,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,professional_office,PROFESSIONAL / OFFICE,office_lawyer,Lawyer,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,professional_office,PROFESSIONAL / OFFICE,office_accountant,Accountant,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,professional_office,PROFESSIONAL / OFFICE,office_real_estate,Real Estate Office,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,beauty,BEAUTY,beauty_hairdresser,Hairdresser,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,beauty,BEAUTY,beauty_salon,Beauty Salon,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,300,beauty,BEAUTY,beauty_spa,Spa,0,,gap,False,0.3,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,food_beverage,FOOD & BEVERAGE,food_restaurant,Restaurant,2,408,limited,True,0.5,0.408,2.546,62
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,food_beverage,FOOD & BEVERAGE,food_fast_food,Fast Food,3,67,moderate,True,0.5,0.067,3.82,84
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,food_beverage,FOOD & BEVERAGE,food_cafe,Cafe,0,1443,gap,False,0.5,1.443,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,food_beverage,FOOD & BEVERAGE,food_bar_pub,Bar / Pub,0,1641,gap,False,0.5,1.641,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,daily_retail,DAILY RETAIL,retail_supermarket,Supermarket,1,56,limited,True,0.5,0.056,1.273,54
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,daily_retail,DAILY RETAIL,retail_convenience,Convenience Store,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,daily_retail,DAILY RETAIL,retail_grocery,Grocery,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,daily_retail,DAILY RETAIL,retail_bakery,Bakery,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,health,HEALTH,health_pharmacy,Pharmacy,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,health,HEALTH,health_clinic,Clinic,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,health,HEALTH,health_hospital,Hospital,0,2424,gap,False,0.5,2.424,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,health,HEALTH,health_dentist,Dentist,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,education,EDUCATION,edu_school,School,0,562,gap,False,0.5,0.562,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,education,EDUCATION,edu_kindergarten,Kindergarten,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,education,EDUCATION,edu_university,University,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,professional_office,PROFESSIONAL / OFFICE,office_company,Company Office,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,professional_office,PROFESSIONAL / OFFICE,office_lawyer,Lawyer,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,professional_office,PROFESSIONAL / OFFICE,office_accountant,Accountant,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,professional_office,PROFESSIONAL / OFFICE,office_real_estate,Real Estate Office,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,beauty,BEAUTY,beauty_hairdresser,Hairdresser,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,beauty,BEAUTY,beauty_salon,Beauty Salon,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,500,beauty,BEAUTY,beauty_spa,Spa,0,,gap,False,0.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,food_beverage,FOOD & BEVERAGE,food_restaurant,Restaurant,5,408,moderate,True,1.0,0.408,1.592,100
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,food_beverage,FOOD & BEVERAGE,food_fast_food,Fast Food,8,67,strong,True,1.0,0.067,2.546,100
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,food_beverage,FOOD & BEVERAGE,food_cafe,Cafe,0,1443,gap,False,1.0,1.443,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,food_beverage,FOOD & BEVERAGE,food_bar_pub,Bar / Pub,0,1641,gap,False,1.0,1.641,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,daily_retail,DAILY RETAIL,retail_supermarket,Supermarket,1,56,limited,True,1.0,0.056,0.318,54
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,daily_retail,DAILY RETAIL,retail_convenience,Convenience Store,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,daily_retail,DAILY RETAIL,retail_grocery,Grocery,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,daily_retail,DAILY RETAIL,retail_bakery,Bakery,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,health,HEALTH,health_pharmacy,Pharmacy,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,health,HEALTH,health_clinic,Clinic,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,health,HEALTH,health_hospital,Hospital,0,2424,gap,False,1.0,2.424,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,health,HEALTH,health_dentist,Dentist,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,education,EDUCATION,edu_school,School,4,562,moderate,True,1.0,0.562,1.273,89
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,education,EDUCATION,edu_kindergarten,Kindergarten,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,education,EDUCATION,edu_university,University,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,professional_office,PROFESSIONAL / OFFICE,office_company,Company Office,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,professional_office,PROFESSIONAL / OFFICE,office_lawyer,Lawyer,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,professional_office,PROFESSIONAL / OFFICE,office_accountant,Accountant,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,professional_office,PROFESSIONAL / OFFICE,office_real_estate,Real Estate Office,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,beauty,BEAUTY,beauty_hairdresser,Hairdresser,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,beauty,BEAUTY,beauty_salon,Beauty Salon,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1000,beauty,BEAUTY,beauty_spa,Spa,0,,gap,False,1.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,food_beverage,FOOD & BEVERAGE,food_restaurant,Restaurant,6,408,strong,True,1.5,0.408,0.849,100
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,food_beverage,FOOD & BEVERAGE,food_fast_food,Fast Food,8,67,strong,True,1.5,0.067,1.132,100
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,food_beverage,FOOD & BEVERAGE,food_cafe,Cafe,1,1443,limited,True,1.5,1.443,0.141,26
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,food_beverage,FOOD & BEVERAGE,food_bar_pub,Bar / Pub,0,1641,gap,False,1.5,1.641,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,daily_retail,DAILY RETAIL,retail_supermarket,Supermarket,1,56,limited,True,1.5,0.056,0.141,54
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,daily_retail,DAILY RETAIL,retail_convenience,Convenience Store,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,daily_retail,DAILY RETAIL,retail_grocery,Grocery,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,daily_retail,DAILY RETAIL,retail_bakery,Bakery,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,health,HEALTH,health_pharmacy,Pharmacy,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,health,HEALTH,health_clinic,Clinic,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,health,HEALTH,health_hospital,Hospital,0,2424,gap,False,1.5,2.424,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,health,HEALTH,health_dentist,Dentist,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,education,EDUCATION,edu_school,School,6,562,strong,True,1.5,0.562,0.849,100
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,education,EDUCATION,edu_kindergarten,Kindergarten,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,education,EDUCATION,edu_university,University,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,professional_office,PROFESSIONAL / OFFICE,office_company,Company Office,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,professional_office,PROFESSIONAL / OFFICE,office_lawyer,Lawyer,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,professional_office,PROFESSIONAL / OFFICE,office_accountant,Accountant,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,professional_office,PROFESSIONAL / OFFICE,office_real_estate,Real Estate Office,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,beauty,BEAUTY,beauty_hairdresser,Hairdresser,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,beauty,BEAUTY,beauty_salon,Beauty Salon,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,1500,beauty,BEAUTY,beauty_spa,Spa,0,,gap,False,1.5,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,food_beverage,FOOD & BEVERAGE,food_restaurant,Restaurant,10,408,strong,True,2.0,0.408,0.796,100
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,food_beverage,FOOD & BEVERAGE,food_fast_food,Fast Food,13,67,strong,True,2.0,0.067,1.035,100
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,food_beverage,FOOD & BEVERAGE,food_cafe,Cafe,2,1443,limited,True,2.0,1.443,0.159,41
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,food_beverage,FOOD & BEVERAGE,food_bar_pub,Bar / Pub,1,1641,limited,True,2.0,1.641,0.08,22
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,daily_retail,DAILY RETAIL,retail_supermarket,Supermarket,2,56,limited,True,2.0,0.056,0.159,69
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,daily_retail,DAILY RETAIL,retail_convenience,Convenience Store,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,daily_retail,DAILY RETAIL,retail_grocery,Grocery,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,daily_retail,DAILY RETAIL,retail_bakery,Bakery,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,health,HEALTH,health_pharmacy,Pharmacy,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,health,HEALTH,health_clinic,Clinic,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,health,HEALTH,health_hospital,Hospital,0,2424,gap,False,2.0,2.424,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,health,HEALTH,health_dentist,Dentist,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,education,EDUCATION,edu_school,School,13,562,strong,True,2.0,0.562,1.035,100
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,education,EDUCATION,edu_kindergarten,Kindergarten,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,education,EDUCATION,edu_university,University,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,professional_office,PROFESSIONAL / OFFICE,office_company,Company Office,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,professional_office,PROFESSIONAL / OFFICE,office_lawyer,Lawyer,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,professional_office,PROFESSIONAL / OFFICE,office_accountant,Accountant,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,professional_office,PROFESSIONAL / OFFICE,office_real_estate,Real Estate Office,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,beauty,BEAUTY,beauty_hairdresser,Hairdresser,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,beauty,BEAUTY,beauty_salon,Beauty Salon,0,,gap,False,2.0,,0.0,0
+Planning Demo,A1,Study Center,origin,34.2011,-118.4148,2000,beauty,BEAUTY,beauty_spa,Spa,0,,gap,False,2.0,,0.0,0
