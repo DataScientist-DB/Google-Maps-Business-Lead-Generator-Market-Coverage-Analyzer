@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.DS_Store
+.env
+.env.*
+!.env.example
+storage/
+apify_storage/
+*.before_fix.bak

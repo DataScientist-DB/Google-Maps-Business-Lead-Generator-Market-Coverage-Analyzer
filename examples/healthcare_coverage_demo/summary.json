@@ -1,0 +1,24 @@
+{
+  "study_name": "Healthcare Coverage Demo",
+  "generated_at": "2026-04-11T07:56:51.731112Z",
+  "rows_pushed": 12,
+  "anchors_count": 1,
+  "radii_count": 3,
+  "categories_count": 4,
+  "groups_count": 1,
+  "services_total": 77,
+  "coverage_status_counts": {
+    "moderate": 3,
+    "limited": 2,
+    "gap": 2,
+    "strong": 5
+  },
+  "strict_mode": true,
+  "notes": [
+    "Independent Overpass-based catchment analysis",
+    "Group-based taxonomy supported (category_group/category_id)",
+    "Use outputMode=raw to export POIs dataset (pois) for Streamlit mapping"
+  ],
+  "entities_count": 77,
+  "pois_dataset_id": "x24TGwPJd0azmhEJo"
+}

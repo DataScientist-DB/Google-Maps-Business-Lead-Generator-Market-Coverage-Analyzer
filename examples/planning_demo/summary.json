@@ -1,0 +1,24 @@
+{
+  "study_name": "Planning Demo",
+  "generated_at": "2026-03-13T17:22:05.637425Z",
+  "rows_pushed": 110,
+  "anchors_count": 1,
+  "radii_count": 5,
+  "categories_count": 22,
+  "groups_count": 6,
+  "services_total": 90,
+  "coverage_status_counts": {
+    "gap": 90,
+    "limited": 10,
+    "moderate": 3,
+    "strong": 7
+  },
+  "strict_mode": true,
+  "notes": [
+    "Independent Overpass-based catchment analysis",
+    "Group-based taxonomy supported (category_group/category_id)",
+    "Use outputMode=raw to export POIs dataset (pois) for Streamlit mapping"
+  ],
+  "entities_count": 90,
+  "pois_dataset_id": "0oCxmXIK0MpNC2V0j"
+}
