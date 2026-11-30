@@ -1,4 +1,47 @@
-# 🚀 GeoLead Catchment Suite — OSM Business Discovery & Market Coverage Analytics
+# OpenStreetMap Scraper – Business Leads & Market Intelligence
+
+Discover local businesses and points of interest (POIs) around specified locations using OpenStreetMap (OSM). Compare nearby services, competitor presence and market coverage across custom search radii. Export structured results for market research, GIS, business prospecting and planning.
+
+## What you get
+
+- Business and POI records in raw mode, with names, coordinates, categories and available addresses or contact details.
+- Catchment metrics by anchor, radius and service category, including service counts, nearest distance, coverage classification and proximity-based accessibility indicators.
+- CSV, Excel (XLSX), JSON summaries and Apify datasets, depending on selected output settings.
+
+OSM coverage varies by location. Contact details are not guaranteed. Radius-based indicators are not travel-time or road-network accessibility measures.
+
+## Who uses this Actor
+
+| Use case | Value |
+|---|---|
+| Business prospecting | Discover nearby businesses and export POI records. |
+| Retail expansion | Screen competitor presence and potential coverage gaps. |
+| Healthcare and education planning | Compare proximity and availability of services. |
+| Real estate and urban planning | Assess surrounding amenities and service coverage. |
+| GIS and BI | Use structured spatial data in analysis workflows. |
+
+## Quick start
+
+Choose an anchor, radii and service categories. Use `summary` for coverage metrics or `raw` to additionally export individual POIs.
+
+```json
+{
+  "studyName": "San Francisco Food Market",
+  "anchors": [
+    {
+      "anchor_id": "A1",
+      "anchor_name": "Downtown SF",
+      "anchor_type": "origin",
+      "lat": 37.7749,
+      "lon": -122.4194
+    }
+  ],
+  "radiiMeters": [500, 1000, 2000],
+  "serviceCategoryGroups": ["food_beverage"],
+  "outputMode": "summary",
+  "outputFormats": ["dataset","csv","xlsx","summaryJson"]
+}
+```
 
 ## 📸 Actor Screenshots
 ### Business Discovery Using OpenStreetMap
@@ -23,169 +66,38 @@ Available exports include catchment metrics, POI records, and summary reports. C
 
 Define study locations, service categories, and analysis radii.
 ---
-# 🌍 OpenStreetMap Location Intelligence
 
-Discover OpenStreetMap points of interest through the Overpass API and analyze service availability, proximity, accessibility, and market coverage.
-The Actor combines POI discovery with spatial analytics to evaluate:
-• service availability  
-• competitor presence  
-• market coverage  
-• accessibility within custom radii  
+## Example Outputs — Verified Local Samples
 
-For each anchor location and catchment radius, the Actor discovers nearby businesses, evaluates proximity and coverage, and exports structured datasets ready for analysis.
+Two local sample output packages are available for reviewing the
+Actor's catchment metrics and OpenStreetMap POI exports.
 
-Outputs include:
-• Apify datasets  
-• CSV  
-• XLSX  
-• AI-ready JSON  
+### Planning Demo — North Hollywood
 
-Perfect for BI dashboards, automation pipelines, and location intelligence workflows.
----
-# 📊 What This Actor Does
+- 110 catchment metrics records
+- 90 POI export records
+- [Catchment Metrics CSV](https://github.com/DataScientist-DB/Google-Maps-Business-Lead-Generator-Market-Coverage-Analyzer/blob/main/examples/planning_demo/catchment_metrics.csv)
+- [Catchment Metrics XLSX](https://github.com/DataScientist-DB/Google-Maps-Business-Lead-Generator-Market-Coverage-Analyzer/blob/main/examples/planning_demo/catchment_metrics.xlsx)
+- [POI Records CSV](https://github.com/DataScientist-DB/Google-Maps-Business-Lead-Generator-Market-Coverage-Analyzer/blob/main/examples/planning_demo/entities_within_radius.csv)
+- [POI Records XLSX](https://github.com/DataScientist-DB/Google-Maps-Business-Lead-Generator-Market-Coverage-Analyzer/blob/main/examples/planning_demo/entities_within_radius.xlsx)
+- [Summary JSON](https://github.com/DataScientist-DB/Google-Maps-Business-Lead-Generator-Market-Coverage-Analyzer/blob/main/examples/planning_demo/summary.json)
 
-For each anchor location and catchment radius, the Actor:
-• discovers nearby businesses and services  
-• collects location and category information  
-• evaluates proximity and accessibility  
-• classifies market coverage (gap / limited / moderate / strong)  
-• generates structured datasets for analysis  
-# Results are exported as:
+### Healthcare Coverage Demo — Boston
 
-• Apify Dataset  
-• CSV files  
-• Excel (XLSX) files  
-• JSON summary reports  
----
-# 🎯 Who Uses This Actor
-This Actor is designed for professionals working with location-based market intelligence.
-Typical users include:
-• 🏙 Urban and regional planners  
-• 🏢 Retail expansion teams  
-• 🏥 Healthcare network planners  
-• 🏫 Education infrastructure planners  
-• 🏢 Real estate analysts  
-• 📊 Location intelligence professionals  
-• 🗺 GIS specialists  
-• 📈 Marketing agencies  
-• 💼 Business consultants  
-• 🚀 Startup founders  
+- 12 catchment metrics records
+- 77 POI export records
+- [Catchment Metrics CSV](https://github.com/DataScientist-DB/Google-Maps-Business-Lead-Generator-Market-Coverage-Analyzer/blob/main/examples/healthcare_coverage_demo/catchment_metrics.csv)
+- [Catchment Metrics XLSX](https://github.com/DataScientist-DB/Google-Maps-Business-Lead-Generator-Market-Coverage-Analyzer/blob/main/examples/healthcare_coverage_demo/catchment_metrics.xlsx)
+- [POI Records CSV](https://github.com/DataScientist-DB/Google-Maps-Business-Lead-Generator-Market-Coverage-Analyzer/blob/main/examples/healthcare_coverage_demo/entities_within_radius.csv)
+- [POI Records XLSX](https://github.com/DataScientist-DB/Google-Maps-Business-Lead-Generator-Market-Coverage-Analyzer/blob/main/examples/healthcare_coverage_demo/entities_within_radius.xlsx)
+- [Summary JSON](https://github.com/DataScientist-DB/Google-Maps-Business-Lead-Generator-Market-Coverage-Analyzer/blob/main/examples/healthcare_coverage_demo/summary.json)
 
-________________________________________
+**Data note:** These are historical local test outputs.
+Their internal row counts, study names, OSM source fields, and POI
+coordinates were checked for consistency. They are not a guarantee
+of current OpenStreetMap availability, data freshness, or identical
+results from the published Actor build.
 
-# ⚡ Quick Start
-
-Run the Actor with this example configuration:
-
-```json
-{
-  "studyName": "San Francisco Food Market",
-  "anchors": [
-    {
-      "anchor_id": "A1",
-      "anchor_name": "Downtown SF",
-      "anchor_type": "origin",
-      "lat": 37.7749,
-      "lon": -122.4194
-    }
-  ],
-  "radiiMeters": [500, 1000, 2000],
-  "serviceCategoryGroups": ["food_beverage"],
-  "outputMode": "summary",
-  "outputFormats": ["dataset","csv","xlsx","summaryJson"]
-}
-```
-
-⚙️ How the Actor Works
-1.	Define anchor locations
-2.	Choose service categories
-3.	Select catchment radii
-4.	Extract nearby businesses and services
-5.	Evaluate market coverage and accessibility
-6.	Export structured datasets
- 
-📈 Market Intelligence Metrics
-The Actor calculates several indicators useful for location strategy and market research.
-Metric	Description
-entity_count	Number of services detected
-nearest_distance_m	Distance to closest service
-coverage_status	Market coverage level (gap / limited / moderate / strong)
-accessibility_score	Accessibility indicator based on proximity
-
-🏢 Business Lead Dataset
-In `raw` mode, the Actor creates a separate `pois` Dataset containing discovered OpenStreetMap POIs. The default Dataset contains catchment metrics.
-Typical fields include:
-Field	Description
-name	Business name
-category	Service category
-address	Address
-latitude	Latitude
-longitude	Longitude
-distance_m	Distance from anchor
-source	OpenStreetMap (OSM)
-
-Export files:
-• entities_within_radius.csv
-• entities_within_radius.xlsx
- 
-📊 Example Output
-Anchor	Radius	Category	Businesses	Coverage
-Downtown SF	500m	Food	28	strong
-Downtown SF	1000m	Health	11	moderate
-Downtown SF	2000m	Education	17	limited
-Example catchment metrics table:
-radius_m	category_group	category_name	services_count	nearest_distance_m	coverage_status
-300	FOOD & BEVERAGE	Fast Food	2	67	limited
-1000	FOOD & BEVERAGE	Fast Food	8	67	strong
-1000	EDUCATION	School	4	562	moderate
-1000	HEALTH	Dentist	0	1632	gap
-
-### Data Availability and Coverage Interpretation
-
-GeoLead Catchment Suite uses public OpenStreetMap Overpass API services, which may occasionally be unavailable, overloaded, or unable to respond within the configured timeout.
-
-A technically successful Actor run does not necessarily mean that all requested POI data was retrieved.
-
-- `coverage_status = "unknown"`: Coverage could not be evaluated.
-- `services_count = null`: The number of matching POIs is unknown, not zero.
-- `data_completeness = "unavailable"`: The requested data could not be retrieved.
-- `nearest_distance_m = null`: The nearest service distance could not be determined.
-
-A zero service count should only be interpreted as no matching services found when the corresponding data retrieval succeeded.
-
-Before using the results for planning or business decisions, review `data_completeness` in `summary.json` and the coverage status of each category.
-
-If retrieval fails, consider rerunning the analysis later. Public Overpass availability is not guaranteed.
-
----
-
-🧠 Real-World Use Cases
-Retail Expansion
-Identify underserved areas before opening a store.
-Healthcare Planning
-Evaluate accessibility of hospitals, clinics, and pharmacies.
-Real Estate Investment
-Assess commercial ecosystems around potential investments.
-Lead Generation
-Generate lists of businesses within defined geographic areas.
-Urban Planning
-Analyze service accessibility across city districts.
- 
-📁 Generated Files
-After each run the Actor generates downloadable files.
-Market Coverage Metrics
-catchment_metrics.csv
-catchment_metrics.xlsx
-Contains:
-• coverage classification
-• accessibility indicators
-• proximity metrics
- 
-Business Lead Dataset
-entities_within_radius.csv
-entities_within_radius.xlsx
-Contains discovered businesses within catchment areas.
- 
 ## 💰 Pricing and User Cost
 
 **Pricing model:** Pay Per Event (PPE).
@@ -210,97 +122,57 @@ Assuming one Actor Start event:
 | Planning Demo | 110 | $0.00335 |
 | Healthcare Coverage Demo | 12 | $0.00041 |
 
-These are illustrative calculations, not verified invoices. Actual event charges depend on the allocated memory, the number of billable results, and the published event prices. As verified in Apify Console on November 17, 2026, users do not separately pay platform usage costs under the current monetization configuration. Always check the current Pricing tab before running the Actor.
+These are illustrative calculations, not verified invoices. Actual charges depend on allocated memory, result count and the current platform pricing rules. The previously reviewed pricing configuration indicated no separate platform usage charge to the user; confirm the current Pricing tab before running.
 
 **Always check the Actor's published Pricing tab before running it.** Prices may change.
 
+## Input parameters
 
-⚙️ Input Parameters
-Parameter	Description
-studyName	Label for analysis run
-anchors	JSON array of anchor locations
-radiiMeters	Catchment radii
-serviceCategoryGroups	Category groups to analyze
-serviceCategories	Optional specific categories
-strictMode	Filters entities using catalog rules
-outputMode	summary or raw
-outputFormats	dataset, csv, xlsx
-maxResultsPerCategory	Limit per category
-timeLimitSeconds	Runtime safeguard
-overpassTimeoutSeconds	Overpass API timeout
-requestTimeoutSeconds	HTTP timeout
- 
-⭐ Why This Actor Is Different
-Unlike a basic POI listing export, this Actor also calculates spatial coverage metrics.
-This Actor performs location intelligence analysis, including:
-• service proximity evaluation
-• market coverage classification
-• accessibility indicators
-• catchment-based analysis
-This makes it suitable for strategic planning and market intelligence, not just scraping.
- 
-🔎 Keywords
-OpenStreetMap scraper
-POI data extractor
-location intelligence tool
-catchment analysis tool
-market coverage analyzer
-site selection analytics
-competitor analysis
- 
-📸 Apify Store Screenshots
-Include these screenshots in the Apify Store page.
-1️⃣ Actor Input Configuration
-Title: Configure Anchor Locations and Catchment Radii
-Caption:
-Define anchor locations, radii, and service categories to analyze market coverage.
- 
-2️⃣ Dataset Results
-Title: Catchment Metrics Dataset
-Caption:
-View catchment metrics for each anchor, radius, and service category.
- 
-3️⃣ CSV / Excel Export
-Title: Export Business Leads to CSV or Excel
-Caption:
-Export structured business lead datasets for analysis or CRM integration.
- 
-4️⃣ Market Coverage Analytics
-Title: Catchment Market Coverage Metrics
-Caption:
-Analyze service availability, accessibility, and market coverage around each location.
+| Parameter | Description |
+|---|---|
+| `studyName` | Analysis label |
+| `anchors` | Anchor locations with coordinates |
+| `radiiMeters` | Search radii in metres |
+| `serviceCategoryGroups` | Service category groups |
+| `serviceCategories` | Optional specific categories |
+| `strictMode` | Apply catalog filtering rules |
+| `outputMode` | `summary` or `raw` |
+| `outputFormats` | Requested dataset and file formats |
+| `maxResultsPerCategory` | Result limit per category |
+| `timeLimitSeconds` | Runtime safeguard |
+| `overpassTimeoutSeconds` | Overpass timeout |
+| `requestTimeoutSeconds` | HTTP timeout |
 
----
+## Output structure
+
+The default Dataset contains catchment metrics, not individual business leads. In `raw` mode, individual POIs are also written to the named `pois` Dataset.
+
+| Output | Contents |
+|---|---|
+| `catchment_metrics.csv` / `.xlsx` | Coverage, service counts, proximity and accessibility metrics |
+| `summary.json` | Study summary and data completeness |
+| `entities_within_radius.csv` / `.xlsx` | Individual POI records in raw mode |
+
+File availability depends on output settings. POI records may include name, category, address, coordinates, distance from anchor and source.
 
 
-## Example Outputs — Verified Local Samples
+### Data Availability and Coverage Interpretation
 
-Two local sample output packages are available for reviewing the
-Actor's catchment metrics and OpenStreetMap POI exports.
+This Actor uses public OpenStreetMap Overpass API services, which may occasionally be unavailable, overloaded, or unable to respond within the configured timeout.
 
-### Planning Demo — North Hollywood
+A technically successful Actor run does not necessarily mean that all requested POI data was retrieved.
 
-- 110 catchment metrics records
-- 90 POI export records
-- [Catchment Metrics CSV](examples/planning_demo/catchment_metrics.csv)
-- [Catchment Metrics XLSX](examples/planning_demo/catchment_metrics.xlsx)
-- [POI Records CSV](examples/planning_demo/entities_within_radius.csv)
-- [POI Records XLSX](examples/planning_demo/entities_within_radius.xlsx)
-- [Summary JSON](examples/planning_demo/summary.json)
+- `coverage_status = "unknown"`: Coverage could not be evaluated.
+- `services_count = null`: The number of matching POIs is unknown, not zero.
+- `data_completeness = "unavailable"`: The requested data could not be retrieved.
+- `nearest_distance_m = null`: The nearest service distance could not be determined.
 
-### Healthcare Coverage Demo — Boston
+A zero service count should only be interpreted as no matching services found when the corresponding data retrieval succeeded.
 
-- 12 catchment metrics records
-- 77 POI export records
-- [Catchment Metrics CSV](examples/healthcare_coverage_demo/catchment_metrics.csv)
-- [Catchment Metrics XLSX](examples/healthcare_coverage_demo/catchment_metrics.xlsx)
-- [POI Records CSV](examples/healthcare_coverage_demo/entities_within_radius.csv)
-- [POI Records XLSX](examples/healthcare_coverage_demo/entities_within_radius.xlsx)
-- [Summary JSON](examples/healthcare_coverage_demo/summary.json)
+Before using the results for planning or business decisions, review `data_completeness` in `summary.json` and the coverage status of each category.
 
-**Data note:** These are historical local test outputs.
-Their internal row counts, study names, OSM source fields, and POI
-coordinates were checked for consistency. They are not a guarantee
-of current OpenStreetMap availability, data freshness, or identical
-results from the published Actor build.
+If retrieval fails, consider rerunning the analysis later. Public Overpass availability is not guaranteed.
 
+## Why use this Actor?
+
+Combine OpenStreetMap POI extraction with catchment-based market coverage and competitor analysis rather than relying on a simple business listing export.
